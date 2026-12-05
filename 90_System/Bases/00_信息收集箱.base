@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.inFolder("00_Inbox")
+views:
+  - type: table
+    name: 待处理收集
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - topic
+  - type: list
+    name: 清单
+    order:
+      - file.name

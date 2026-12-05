@@ -1,0 +1,26 @@
+filters:
+  and:
+    - note.type == "project"
+views:
+  - type: table
+    name: 项目总览
+    order:
+      - file.name
+      - status
+      - area
+      - priority
+      - updated
+      - topic
+  - type: kanban
+    name: 按状态看板
+    groupBy:
+      property: status
+      direction: ASC
+  - type: cards
+    name: View
+  - type: kanban
+    name: View 2
+  - type: list
+    name: View 3
+  - type: table
+    name: View 4

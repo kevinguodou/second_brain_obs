@@ -1,0 +1,22 @@
+filters:
+  or:
+    - note.type == "concept"
+    - note.type == "principle"
+    - note.type == "theory"
+    - note.type == "fact"
+    - note.type == "method"
+views:
+  - type: table
+    name: 知识总览
+    order:
+      - file.name
+      - type
+      - area
+      - status
+      - confidence
+      - updated
+      - topic
+  - type: list
+    name: 知识清单
+    order:
+      - file.name

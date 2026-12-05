@@ -1,0 +1,18 @@
+filters:
+  and:
+    - 'note.type == "media"'
+views:
+  - type: table
+    name: 媒体总览
+    order:
+      - file.name
+      - note.media_type
+      - note.year
+      - note.status
+      - note.storage_volume
+      - note.storage_path
+      - note.topic
+  - type: list
+    name: 媒体清单
+    order:
+      - file.name

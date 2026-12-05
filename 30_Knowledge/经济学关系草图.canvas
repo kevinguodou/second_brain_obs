@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"n1","type":"file","file":"30_Knowledge/Concepts/供求关系.md","x":0,"y":0,"width":260,"height":140},
+		{"id":"n3","type":"file","file":"30_Knowledge/Concepts/边际成本.md","x":360,"y":240,"width":260,"height":200},
+		{"id":"n4","type":"file","file":"10_Projects/经济学知识框架.md","x":760,"y":120,"width":300,"height":160},
+		{"id":"n5","type":"text","text":"思考提示\n\n价格变化不等于需求变化。分析市场时，应区分需求移动、供给移动、成本变化、库存调整和制度约束。\n\n此图用于初步整理，正式架构图请使用 draw.io。","x":0,"y":280,"width":300,"height":240},
+		{"id":"n2","type":"file","file":"30_Knowledge/Concepts/价格机制.md","x":440,"y":-240,"width":260,"height":140}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"n1","fromSide":"right","toNode":"n2","toSide":"left","label":"供求变化影响价格信号"},
+		{"id":"e2","fromNode":"n3","fromSide":"top","toNode":"n2","toSide":"bottom","label":"成本影响供给决策"},
+		{"id":"e3","fromNode":"n1","fromSide":"right","toNode":"n4","toSide":"left","label":"基础概念"},
+		{"id":"e4","fromNode":"n2","fromSide":"right","toNode":"n4","toSide":"left","label":"市场协调机制"}
+	]
+}
