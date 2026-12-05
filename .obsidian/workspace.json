@@ -11,10 +11,14 @@
             "id": "99809b1622f892ba",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Home"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 261.71875
+    "width": 440.79296875
   },
   "right": {
     "id": "b0b363486b7f8fc3",
@@ -157,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,8 +201,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80ea61bc518f8498",
+  "active": "99809b1622f892ba",
   "lastOpenFiles": [
+    "Odysseas.md",
+    "2026-12-05.md",
+    "Home.md",
     "README.md",
     "50_Daily/12.5.md",
     "50_Daily/每日笔记索引.md",
@@ -207,14 +215,11 @@
     "90_System/Guides/工作流总览.md",
     "00_Inbox/来源待处理.md",
     "Untitled.canvas",
-    "2026-12-05.md",
     "90_System/Templates/08_项目笔记.md",
-    "Home.md",
     "90_System/Templates/01_每日笔记.md",
     "Untitled 2.base",
     "Untitled.base",
     "Untitled 1.base",
-    "Odysseas.md",
     "Untitled 1.md",
     "Untitled.md",
     "40_Sources/Videos/视频索引.md",
