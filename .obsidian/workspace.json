@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "00_Inbox/收集箱.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "收集箱"
+            }
+          },
+          {
+            "id": "410b70e283f9255e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "40_Sources/Videos/视频索引.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "视频索引"
+            }
+          },
+          {
+            "id": "61a6a896a9526465",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How To Research ANY Topic"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -46,7 +75,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "文件列表"
             }
           },
           {
@@ -55,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "zo",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,7 +112,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 440.79296875
+    "width": 278.58984375
   },
   "right": {
     "id": "b0b363486b7f8fc3",
@@ -99,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Odysseas.md",
+                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -109,7 +138,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "反向链接"
             }
           },
           {
@@ -118,12 +147,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "90_System/Bases/00_信息收集箱.base",
+                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "出链"
             }
           },
           {
@@ -138,7 +167,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "标签"
             }
           },
           {
@@ -161,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "00_Inbox/数字产品研究.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,60 +214,60 @@
       }
     ],
     "direction": "horizontal",
-    "width": 421.1640625
+    "width": 390.33984375
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "99809b1622f892ba",
+  "active": "61a6a896a9526465",
   "lastOpenFiles": [
-    "Odysseas.md",
-    "2026-12-05.md",
-    "Home.md",
-    "README.md",
-    "50_Daily/12.5.md",
-    "50_Daily/每日笔记索引.md",
-    "60_Media/README.md",
-    "80_Archives/README.md",
-    "60_Media/媒体索引.md",
-    "90_System/Guides/工作流总览.md",
+    "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+    "未命名.md",
+    "Clippings/如何利用SVG提升视觉设计表现力？.md",
+    "Clippings/Obsidian The King of Learning Tools (FULL GUIDE + SETUP).md",
+    "Clippings/Post by @rapidmlx on X.md",
+    "Clippings",
+    "20_Areas/AI与信息检索.md",
+    "40_Sources/Videos/Simple-Made-Easy-Rich-Hickey.md",
+    "20_Areas/AI与信息检索/prompt/视频内容转化为 Obsidian 个人知识库笔记.md",
+    "10_Projects/全球能源市场研究.md",
+    "20_Areas/投资与资本市场.md",
+    "20_Areas/心理学与认知.md",
+    "20_Areas/AI与信息检索/AI与信息检索未命名.md",
+    "20_Areas/AI与信息检索",
+    "20_Areas/AI与信息检索/prompt",
+    "40_Sources/Videos/视频索引.md",
+    "40_Sources/Web/网页索引.md",
     "00_Inbox/来源待处理.md",
+    "00_Inbox/数字产品研究.md",
+    "90_System/Guides/插件配置指南.md",
+    "90_System/Guides/工作流总览.md",
+    "90_System/Guides/属性规范.md",
+    "90_System/Guides/同步与备份指南.md",
+    "90_System/Guides/README-开始使用.md",
+    "99_Attachments/README.md",
+    "00_Inbox/收集箱.md",
+    "计算机研究.md",
+    "00_Inbox/灵感收集.md",
+    "00_Inbox/Web-Clippings/Sam Altman's Method for Clear Thinking.md",
+    "file:/Users/guodou/Downloads/today_same_activity_full_flow.excalidraw",
     "Untitled.canvas",
-    "90_System/Templates/08_项目笔记.md",
-    "90_System/Templates/01_每日笔记.md",
     "Untitled 2.base",
     "Untitled.base",
     "Untitled 1.base",
-    "Untitled 1.md",
-    "Untitled.md",
-    "40_Sources/Videos/视频索引.md",
-    "40_Sources/Reports/报告索引.md",
-    "40_Sources/Reports/测试.md",
     "90_System/Bases/30_核心知识库.base",
-    "90_System/Guides/插件配置指南.md",
-    "90_System/Guides/README-开始使用.md",
-    "Clippings/Obsidian The King of Learning Tools (FULL GUIDE + SETUP).md",
-    "Clippings/Post by @rapidmlx on X.md",
-    "Clippings/如何利用SVG提升视觉设计表现力？.md",
-    "腾讯​.md",
-    "@rapidmlx.md",
     "90_System/Bases/00_信息收集箱.base",
-    "Clippings",
     "90_System/Bases/10_研究项目库.base",
-    "10_Projects/个人知识管理系统迭代.md",
-    "30_Knowledge/经济学关系草图.canvas",
-    "Untitled",
-    "90_System/Bases/40_来源资料库.base"
+    "30_Knowledge/经济学关系草图.canvas"
   ]
 }
