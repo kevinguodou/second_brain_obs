@@ -27,30 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "40_Sources/Videos/视频索引.md",
+                "file": "80_Archives/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "视频索引"
-            }
-          },
-          {
-            "id": "61a6a896a9526465",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How To Research ANY Topic"
+              "title": "README"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -75,7 +61,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "文件列表"
+              "title": "Files"
             }
           },
           {
@@ -112,7 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.58984375
+    "width": 367.3671875
   },
   "right": {
     "id": "b0b363486b7f8fc3",
@@ -128,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+                "file": "80_Archives/README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -138,7 +124,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "反向链接"
+              "title": "Backlinks"
             }
           },
           {
@@ -147,12 +133,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+                "file": "80_Archives/README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "出链"
+              "title": "Outgoing links"
             }
           },
           {
@@ -181,7 +167,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "添加笔记属性"
             }
           },
           {
@@ -190,13 +176,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Inbox/数字产品研究.md",
+                "file": "90_System/Bases/35_Prompt资产库.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "大纲"
             }
           },
           {
@@ -208,66 +194,86 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "7c29e017ceb8dfb2",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Chat"
+            }
+          },
+          {
+            "id": "65c7c05264f6ed0c",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-chat-view",
+              "state": {},
+              "icon": "message-square",
+              "title": "Copilot Quick Chat"
+            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 390.33984375
+    "width": 382.8828125
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:打开快速切换": false,
-      "graph:查看关系图谱": false,
-      "canvas:新建白板": false,
-      "daily-notes:打开/创建今天的日记": false,
-      "templates:插入模板": false,
-      "command-palette:打开命令面板": false,
-      "bases:新建数据库": false,
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "obsidian-git:Open Git source control": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "copilot:Open Copilot Chat": false
     }
   },
-  "active": "61a6a896a9526465",
+  "active": "410b70e283f9255e",
   "lastOpenFiles": [
-    "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
-    "未命名.md",
-    "Clippings/如何利用SVG提升视觉设计表现力？.md",
-    "Clippings/Obsidian The King of Learning Tools (FULL GUIDE + SETUP).md",
-    "Clippings/Post by @rapidmlx on X.md",
-    "Clippings",
+    "Home.md",
+    "30_Knowledge/Prompts/Prompt工程索引.md",
     "20_Areas/AI与信息检索.md",
-    "40_Sources/Videos/Simple-Made-Easy-Rich-Hickey.md",
-    "20_Areas/AI与信息检索/prompt/视频内容转化为 Obsidian 个人知识库笔记.md",
-    "10_Projects/全球能源市场研究.md",
-    "20_Areas/投资与资本市场.md",
-    "20_Areas/心理学与认知.md",
-    "20_Areas/AI与信息检索/AI与信息检索未命名.md",
-    "20_Areas/AI与信息检索",
-    "20_Areas/AI与信息检索/prompt",
-    "40_Sources/Videos/视频索引.md",
-    "40_Sources/Web/网页索引.md",
-    "00_Inbox/来源待处理.md",
-    "00_Inbox/数字产品研究.md",
-    "90_System/Guides/插件配置指南.md",
-    "90_System/Guides/工作流总览.md",
-    "90_System/Guides/属性规范.md",
-    "90_System/Guides/同步与备份指南.md",
-    "90_System/Guides/README-开始使用.md",
-    "99_Attachments/README.md",
     "00_Inbox/收集箱.md",
-    "计算机研究.md",
-    "00_Inbox/灵感收集.md",
-    "00_Inbox/Web-Clippings/Sam Altman's Method for Clear Thinking.md",
-    "file:/Users/guodou/Downloads/today_same_activity_full_flow.excalidraw",
+    "30_Knowledge/Prompts/02_信息处理/RSS信息分析.md",
+    "Prompt Engineering.md",
+    "知识架构设计.md",
+    "90_System/Templates/10_Prompt笔记.md",
+    "30_Knowledge/Prompts/03_知识生产/Obsidian知识笔记生成.md",
+    "90_System/Bases/35_Prompt资产库.base",
+    "30_Knowledge/Prompts/01_知识研究/视频知识提取.md",
+    "90_System/Bases/40_来源资料库.base",
+    "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
+    "90_System/Templates/01_每日笔记.md",
+    "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
+    "30_Knowledge/Prompts/01_知识研究/文献研究与分析.md",
+    "30_Knowledge/Prompts/05_决策与分析/经济机制分析.md",
+    "30_Knowledge/Prompts/05_决策与分析/投资研究.md",
+    "30_Knowledge/Prompts/05_决策与分析/复杂问题分析.md",
+    "30_Knowledge/Prompts/05_决策与分析",
+    "30_Knowledge/Prompts/04_产品与软件开发/代码审查.md",
+    "30_Knowledge/Prompts/04_产品与软件开发/产品调研.md",
+    "30_Knowledge/Prompts/04_产品与软件开发/产品架构设计.md",
+    "30_Knowledge/Prompts/04_产品与软件开发",
+    "30_Knowledge/Prompts/03_知识生产/知识架构图生成.md",
+    "30_Knowledge/Prompts/03_知识生产/知识关联分析.md",
+    "30_Knowledge/Prompts/03_知识生产",
+    "30_Knowledge/Prompts/02_信息处理/多来源信息交叉验证.md",
+    "30_Knowledge/Prompts/02_信息处理/信息价值评估.md",
+    "30_Knowledge/Prompts/02_信息处理/YouTube评论分析.md",
+    "30_Knowledge/Prompts/02_信息处理",
+    "30_Knowledge/Prompts/01_知识研究",
+    "copilot/copilot-conversations/agent__在templates中添加以下模版---_type_prompt_status_active_created_dat@20261207_165149.md",
+    "copilot/copilot-conversations",
+    "copilot/skills/obsidian-bases/LICENSE",
+    "copilot/skills/obsidian-bases/references",
     "Untitled.canvas",
-    "Untitled 2.base",
-    "Untitled.base",
-    "Untitled 1.base",
-    "90_System/Bases/30_核心知识库.base",
-    "90_System/Bases/00_信息收集箱.base",
-    "90_System/Bases/10_研究项目库.base",
     "30_Knowledge/经济学关系草图.canvas"
   ]
 }

@@ -307,3 +307,4 @@ Timestamps:
 **30:23** · So, you may as well take your passion and your interest and your effort, and convert it into something that people want to see. And that will do you and them a favor. And speaking of, if you want to know how to convert your research into a decent essay, I'll link a video to that on screen. And as always, I want to hear your thoughts.
 
 **30:39** · Tell me your best research tips, how you've experienced it through college and stuff, and thank you so much for watching.
+

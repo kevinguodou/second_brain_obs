@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.folder.startsWith("30_Knowledge/Prompts")
+formulas:
+  Untitled: ""
+properties:
+  file.name:
+    displayName: 文件名
+views:
+  - type: table
+    name: 视图
+    order:
+      - file.name
+      - category
+      - status
+      - model
+      - topic
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: View
