@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Inbox/收集箱.md",
+                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "收集箱"
-            }
-          },
-          {
-            "id": "410b70e283f9255e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80_Archives/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
+              "title": "研究专题架构构建"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 367.3671875
+    "width": 276.48828125
   },
   "right": {
     "id": "b0b363486b7f8fc3",
@@ -114,8 +99,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "80_Archives/README.md",
-                "collapseAll": false,
+                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -133,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "80_Archives/README.md",
+                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "90_System/Bases/35_Prompt资产库.base",
+                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "大纲"
+              "title": "Outline"
             }
           },
           {
@@ -215,11 +200,12 @@
               "title": "Copilot Quick Chat"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 382.8828125
+    "width": 412.96484375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -235,11 +221,23 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "410b70e283f9255e",
+  "active": "8f80a2d245baa223",
   "lastOpenFiles": [
-    "Home.md",
     "30_Knowledge/Prompts/Prompt工程索引.md",
+    "00_Inbox/Web-Clippings/\"Uncle\" Bob Martin - \"The Future of Programming\".md",
+    "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+    "99_Attachments/Pasted image 20261208151615.png",
+    "99_Attachments/Pasted image 20261208151634.png",
+    "99_Attachments/Pasted image 20261208151303.png",
+    "99_Attachments/Pasted image 20261208151216.png",
+    "99_Attachments/README.md",
+    "60_Media/媒体索引.md",
+    "60_Media/README.md",
+    "30_Knowledge/Prompts/01_知识研究/视频知识提取.md",
+    "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
     "20_Areas/AI与信息检索.md",
+    "80_Archives/README.md",
+    "Home.md",
     "00_Inbox/收集箱.md",
     "30_Knowledge/Prompts/02_信息处理/RSS信息分析.md",
     "Prompt Engineering.md",
@@ -247,9 +245,7 @@
     "90_System/Templates/10_Prompt笔记.md",
     "30_Knowledge/Prompts/03_知识生产/Obsidian知识笔记生成.md",
     "90_System/Bases/35_Prompt资产库.base",
-    "30_Knowledge/Prompts/01_知识研究/视频知识提取.md",
     "90_System/Bases/40_来源资料库.base",
-    "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
     "90_System/Templates/01_每日笔记.md",
     "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
     "30_Knowledge/Prompts/01_知识研究/文献研究与分析.md",
@@ -259,17 +255,10 @@
     "30_Knowledge/Prompts/05_决策与分析",
     "30_Knowledge/Prompts/04_产品与软件开发/代码审查.md",
     "30_Knowledge/Prompts/04_产品与软件开发/产品调研.md",
-    "30_Knowledge/Prompts/04_产品与软件开发/产品架构设计.md",
     "30_Knowledge/Prompts/04_产品与软件开发",
-    "30_Knowledge/Prompts/03_知识生产/知识架构图生成.md",
-    "30_Knowledge/Prompts/03_知识生产/知识关联分析.md",
     "30_Knowledge/Prompts/03_知识生产",
-    "30_Knowledge/Prompts/02_信息处理/多来源信息交叉验证.md",
-    "30_Knowledge/Prompts/02_信息处理/信息价值评估.md",
-    "30_Knowledge/Prompts/02_信息处理/YouTube评论分析.md",
     "30_Knowledge/Prompts/02_信息处理",
     "30_Knowledge/Prompts/01_知识研究",
-    "copilot/copilot-conversations/agent__在templates中添加以下模版---_type_prompt_status_active_created_dat@20261207_165149.md",
     "copilot/copilot-conversations",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references",
