@@ -13,15 +13,145 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
+                "file": "20_Areas/AI与信息检索.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "研究专题架构构建"
+              "title": "AI与信息检索"
+            }
+          },
+          {
+            "id": "89cba3c628312ddd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "书籍知识体系提取"
+            }
+          },
+          {
+            "id": "45b938875c00e3d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/c/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "03e62d94bdb2dda6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/Documents/knowledge/network/internet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "internet"
+            }
+          },
+          {
+            "id": "6f06c33bf5796233",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/Documents/knowledge/network/internet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "internet"
+            }
+          },
+          {
+            "id": "eb0a5177f6c6d397",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/Documents/knowledge/code/code_base.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "code_base"
+            }
+          },
+          {
+            "id": "a29c225e928097d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "书籍知识体系提取"
+            }
+          },
+          {
+            "id": "8254f04562c5d485",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Inbox/Web-Clippings/Post by @saprmarks on X.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Post by @saprmarks on X"
+            }
+          },
+          {
+            "id": "d8cfe06d608772c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/Downloads/redis-multi-cli/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "208cbb6e0bcf6db1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/guodou/Documents/aliyun/服务器配置记录.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "服务器配置记录"
             }
           }
-        ]
+        ],
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -83,7 +213,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 276.48828125
+    "width": 387.16015625
   },
   "right": {
     "id": "b0b363486b7f8fc3",
@@ -161,7 +291,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
+                "file": "file:/Users/guodou/Documents/aliyun/服务器配置记录.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,7 +335,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 412.96484375
+    "width": 406.3828125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,47 +351,48 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "8f80a2d245baa223",
+  "active": "65c7c05264f6ed0c",
   "lastOpenFiles": [
-    "30_Knowledge/Prompts/Prompt工程索引.md",
-    "00_Inbox/Web-Clippings/\"Uncle\" Bob Martin - \"The Future of Programming\".md",
-    "00_Inbox/Web-Clippings/How To Research ANY Topic.md",
+    "file:/Users/guodou/Documents/books/注意力商人 - Tim Wu.md",
+    "file:/Users/guodou/Downloads/redis-multi-cli/README.md",
+    "file:/Users/guodou/Documents/aliyun/服务器配置记录.md",
+    "00_Inbox/Web-Clippings/Post by @saprmarks on X.md",
+    "00_Inbox/Web-Clippings/Post by @MTSmkts on X.md",
+    "00_Inbox/Web-Clippings/Post by @thedankoe on X.md",
+    "00_Inbox/灵感收集.md",
+    "90_System/README.md",
     "99_Attachments/Pasted image 20261208151615.png",
     "99_Attachments/Pasted image 20261208151634.png",
+    "99_Attachments/README.md",
+    "40_Sources/Literature/文献索引.md",
+    "60_Media/媒体索引.md",
+    "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
+    "file:/Users/guodou/Library/Group Containers/group.com.apple.notes/Accounts/D3CFE3A1-7AB5-4AB8-8C55-394DE7431B90/Media/CF08FF27-360A-493D-AD5E-E0F71A1A0E5D/1_302746B6-4501-49F3-B4FD-FBE6BCBEB62A/陪诊师培训知识汇总.md",
+    "file:/Users/guodou/Documents/knowledge/code/code_base.md",
+    "00_Inbox/Web-Clippings/服务端技术方案.md",
+    "file:/Users/guodou/Documents/knowledge/network/internet.md",
+    "file:/Users/guodou/c/README.md",
+    "file:/Users/guodou/Downloads/计算机原理_完整研究专题知识架构.md",
+    "file:/Users/guodou/Downloads/计算机领域主要数学知识_完整研究专题知识架构.md",
+    "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
+    "20_Areas/数字产品.md",
+    "20_Areas/计算机技术.md",
+    "20_Areas/文化与艺术.md",
+    "20_Areas/AI与信息检索.md",
+    "20_Areas/政治与历史.md",
+    "20_Areas/投资与资本市场.md",
+    "90_System/Bases/35_Prompt资产库.base",
+    "90_System/Bases/00_信息收集箱.base",
     "99_Attachments/Pasted image 20261208151303.png",
     "99_Attachments/Pasted image 20261208151216.png",
-    "99_Attachments/README.md",
-    "60_Media/媒体索引.md",
-    "60_Media/README.md",
-    "30_Knowledge/Prompts/01_知识研究/视频知识提取.md",
-    "30_Knowledge/Prompts/01_知识研究/书籍知识体系提取.md",
-    "20_Areas/AI与信息检索.md",
-    "80_Archives/README.md",
-    "Home.md",
-    "00_Inbox/收集箱.md",
-    "30_Knowledge/Prompts/02_信息处理/RSS信息分析.md",
-    "Prompt Engineering.md",
-    "知识架构设计.md",
-    "90_System/Templates/10_Prompt笔记.md",
-    "30_Knowledge/Prompts/03_知识生产/Obsidian知识笔记生成.md",
-    "90_System/Bases/35_Prompt资产库.base",
     "90_System/Bases/40_来源资料库.base",
-    "90_System/Templates/01_每日笔记.md",
-    "30_Knowledge/Prompts/01_知识研究/研究专题架构构建.md",
-    "30_Knowledge/Prompts/01_知识研究/文献研究与分析.md",
-    "30_Knowledge/Prompts/05_决策与分析/经济机制分析.md",
-    "30_Knowledge/Prompts/05_决策与分析/投资研究.md",
-    "30_Knowledge/Prompts/05_决策与分析/复杂问题分析.md",
     "30_Knowledge/Prompts/05_决策与分析",
-    "30_Knowledge/Prompts/04_产品与软件开发/代码审查.md",
-    "30_Knowledge/Prompts/04_产品与软件开发/产品调研.md",
     "30_Knowledge/Prompts/04_产品与软件开发",
     "30_Knowledge/Prompts/03_知识生产",
     "30_Knowledge/Prompts/02_信息处理",
     "30_Knowledge/Prompts/01_知识研究",
     "copilot/copilot-conversations",
     "copilot/skills/obsidian-bases/LICENSE",
-    "copilot/skills/obsidian-bases/references",
     "Untitled.canvas",
     "30_Knowledge/经济学关系草图.canvas"
   ]
